@@ -1,0 +1,25 @@
+# JetBrains Dark (New UI)
+# Colors from VS Code extension zxchhh.jetbrains-dark-new-ui-1.2.0
+# (red #f75464 and cursor #ced0d6 are not in the extension)
+background = #1e1f22
+foreground = #bcbec4
+cursor-color = #ced0d6
+cursor-text = #1e1f22
+selection-background = #2e436e
+selection-foreground = #bcbec4
+palette = 0=#2b2d30
+palette = 1=#f75464
+palette = 2=#5f826b
+palette = 3=#b3ae60
+palette = 4=#548af7
+palette = 5=#94558d
+palette = 6=#2aacb8
+palette = 7=#bcbec4
+palette = 8=#7a7e85
+palette = 9=#f75464
+palette = 10=#6aab73
+palette = 11=#d5b778
+palette = 12=#56a8f5
+palette = 13=#c77dbb
+palette = 14=#2fbaa3
+palette = 15=#ffffff
