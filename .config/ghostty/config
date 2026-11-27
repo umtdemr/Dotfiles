@@ -5,8 +5,9 @@
 command = tmux new-session -A -s main
 
 # Appearance
-theme = poimandres
+theme = merino-dark-rex
 background-opacity = 1
+alpha-blending = native
 font-family = JetBrains Mono
 font-style = Medium
 font-size = 12
@@ -22,3 +23,7 @@ gtk-titlebar = false
 keybind = ctrl+shift+r=reload_config
 keybind = ctrl+minus=decrease_font_size:1
 keybind = ctrl+zero=reset_font_size
+
+# Cursor trail shader
+custom-shader = shaders/comet.glsl
+custom-shader-animation = true
